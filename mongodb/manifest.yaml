@@ -1,0 +1,49 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mongodb
+  namespace: roboshop
+  labels:
+    project: roboshop
+    tier: database
+    component: mongodb
+spec:
+  replicas: 1
+  selector:
+    matchlabels:
+      project: roboshop
+      tier: database
+      component: mongodb
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        tier: database
+        component: mongodb
+    spec:
+      containers:
+        - name: mongodb
+          image: mongodb
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mongodb
+  namespace: roboshop
+  labels:
+    project: roboshop
+    tier: database
+    component: mongodb
+spec:
+  selector:
+    project: roboshop
+    tier: database
+    component: mongodb
+  ports:
+    - protocol: TCP
+      port: 27017
+      targetPort: 27017
+
+
+#How to execute this manifest file:
