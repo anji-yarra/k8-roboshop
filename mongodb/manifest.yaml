@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
         - name: mongodb
-          image: mongodb
+          image: anjiyarra/mongodb
 ---
 apiVersion: v1
 kind: Service
@@ -47,3 +47,4 @@ spec:
 
 
 #How to execute this manifest file:
+#kubectl apply -f manifest.yaml
