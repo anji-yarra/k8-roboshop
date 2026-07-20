@@ -36,7 +36,7 @@ spec:
     spec:
       containers:
       - name: user
-        image: anjiyarra/user:v1
+        image: anjiyarra/user:latest
         envFrom:
         - configMapRef:
             name: user
