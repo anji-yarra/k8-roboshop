@@ -36,7 +36,7 @@ spec:
     spec:
       containers:
       - name: cart
-        image: anjiyarra/cart:latest
+        image: anjiyarra/cart:v1
         envFrom:
         - configMapRef:
             name: cart
