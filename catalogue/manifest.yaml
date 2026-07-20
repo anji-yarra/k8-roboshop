@@ -16,6 +16,7 @@ metadata:
 
   labels:
     project: roboshop
+    
     tier: backend
     component: catalogue
 spec:
